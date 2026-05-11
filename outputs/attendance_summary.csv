@@ -1,0 +1,9 @@
+employee_id,total_present_days,total_absent_days
+E001,1,1
+E002,2,0
+E003,2,0
+E004,0,2
+E005,1,0
+E006,1,0
+E007,2,0
+E008,0,1
